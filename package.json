@@ -50,25 +50,25 @@
     "release": "nr lint && nr fmt:check && nr prepack && changelogen --release && npm publish && git push --follow-tags"
   },
   "dependencies": {
-    "@nuxt/kit": "^4.6.0",
-    "@unlayer/types": "^1.516.0",
+    "@nuxt/kit": "^4.7.0",
+    "@unlayer/types": "^1.545.0",
     "defu": "^6.1.7",
-    "uuid": "^14.0.2"
+    "uuid": "^14.0.3"
   },
   "devDependencies": {
     "@antfu/ni": "^30.6.0",
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
-    "@nuxt/module-builder": "^1.0.3",
-    "@nuxt/schema": "^4.6.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@nuxt/module-builder": "^1.0.4",
+    "@nuxt/schema": "^4.7.0",
     "@types/node": "latest",
     "@types/uuid": "^11.0.0",
     "changelogen": "^0.6.2",
     "husky": "^9.1.7",
-    "nuxt": "^4.6.0",
-    "oxfmt": "^0.72.0",
-    "oxlint": "^1.87.0",
-    "vue-tsc": "^3.3.12"
+    "nuxt": "^4.7.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "vue-tsc": "^3.3.14"
   },
   "overrides": {
     "typescript": "6.0.3"
