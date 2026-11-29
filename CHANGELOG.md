@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.1.2
+
+[compare changes](https://github.com/BayBreezy/nuxt-unlayer/compare/v0.1.1...v0.1.2)
+
+### 🩹 Fixes
+
+- **docs:** Type the sample design passed to the demo editor ([4fc49f9](https://github.com/BayBreezy/nuxt-unlayer/commit/4fc49f9))
+
+### 🏡 Chore
+
+- Add Netlify configuration and set Bun version in package.json ([f6a845b](https://github.com/BayBreezy/nuxt-unlayer/commit/f6a845b))
+- Add node-gyp as a devDependency and update Netlify configuration ([d653547](https://github.com/BayBreezy/nuxt-unlayer/commit/d653547))
+- **docs:** Update dependencies ([1362b0d](https://github.com/BayBreezy/nuxt-unlayer/commit/1362b0d))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.1
 
 [compare changes](https://github.com/BayBreezy/nuxt-unlayer/compare/v0.1.0...v0.1.1)
