@@ -33,9 +33,6 @@
     "typescript": "6.0.3",
     "vue": "latest"
   },
-  "overrides": {
-    "mdast-util-to-markdown": "2.1.2"
-  },
   "trustedDependencies": [
     "@morev/vue-transitions",
     "@parcel/watcher",
