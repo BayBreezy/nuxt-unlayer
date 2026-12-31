@@ -36,7 +36,9 @@ jobs:
             exit 1
           fi
       - run: bun install --frozen-lockfile
-      - run: bunx nuxt-module-build build --stub && bunx nuxt-module-build prepare
+      # tsconfig.json extends docs/.nuxt/tsconfig.json, so the docs app has to be prepared first.
+      - run: bun install --frozen-lockfile --cwd docs
+      - run: bun run dev:prepare
       - run: bun run lint
       - run: bun run fmt:check
       - run: bun run prepack
