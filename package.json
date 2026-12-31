@@ -1,6 +1,6 @@
 {
   "name": "nuxt-unlayer",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Module used to add the Unlayer email builder to your Nuxt app.",
   "keywords": [
     "builder",

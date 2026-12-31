@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.1.3
+
+[compare changes](https://github.com/BayBreezy/nuxt-unlayer/compare/v0.1.2...v0.1.3)
+
+### 🏡 Chore
+
+- **docs:** Update dependencies ([d8374e3](https://github.com/BayBreezy/nuxt-unlayer/commit/d8374e3))
+
+### 🤖 CI
+
+- Publish from tags with trusted publishing and fix Dependabot for Bun ([397cc9f](https://github.com/BayBreezy/nuxt-unlayer/commit/397cc9f))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.2
 
 [compare changes](https://github.com/BayBreezy/nuxt-unlayer/compare/v0.1.1...v0.1.2)
